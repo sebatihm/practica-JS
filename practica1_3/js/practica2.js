@@ -3,8 +3,8 @@ const factura = Number(prompt('Ingrese el total de la factura'));
 const propinaPercent = 0.10;
 
 if(isNaN(factura)){
-    alert('El input no es un numero');
     console.log('Recargue la pagina para intentarlo nuevamente');
+    alert('El input no es un numero');
 }else{
     let propina = factura * propinaPercent;
 

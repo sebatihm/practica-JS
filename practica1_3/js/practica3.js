@@ -1,6 +1,7 @@
 /* Agrega tu código js ... */
 let billTotals = [50, 150, 20, 500,];
 let tips =[];
+console.log('Valores a calcular: '+billTotals);
 
 for(let bill of billTotals){
     let percent = 0;
